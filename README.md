@@ -132,11 +132,11 @@ back to English in the app.
 | Language | Translation | Contributors |
 | --- | --- | --- |
 | [English (en)](apps/desktop/src/renderer/src/i18n/en.json) | <img src="assets/i18n/status/en.svg" alt="English source: 783 valid strings."> Complete | - |
-| [Deutsch (de)](apps/desktop/src/renderer/src/i18n/de.json) | <img src="assets/i18n/status/de.svg" alt="Deutsch (de): 749 accepted, 7 review, 27 missing; 96.6%."> 96.6% | [TarekLP](https://github.com/TarekLP) |
-| [Italiano (it)](apps/desktop/src/renderer/src/i18n/it.json) | <img src="assets/i18n/status/it.svg" alt="Italiano (it): 412 accepted, 4 review, 367 missing; 53.1%."> 53.1% | [Enderbox89](https://github.com/Enderbox89) |
+| [Deutsch (de)](apps/desktop/src/renderer/src/i18n/de.json) | <img src="assets/i18n/status/de.svg" alt="Deutsch (de): 749 accepted, 7 review, 27 missing; 96.6%."> 96.6% | [ShulhaOleh](https://github.com/ShulhaOleh), [TarekLP](https://github.com/TarekLP) |
+| [Italiano (it)](apps/desktop/src/renderer/src/i18n/it.json) | <img src="assets/i18n/status/it.svg" alt="Italiano (it): 412 accepted, 4 review, 367 missing; 53.1%."> 53.1% | [Enderbox89](https://github.com/Enderbox89), [ShulhaOleh](https://github.com/ShulhaOleh) |
 | [Polski (pl)](apps/desktop/src/renderer/src/i18n/pl.json) | <img src="assets/i18n/status/pl.svg" alt="Polski (pl): 480 accepted, 4 review, 299 missing; 61.8%."> 61.8% | [djpersik](https://github.com/djpersik) |
 | [Русский (ru)](apps/desktop/src/renderer/src/i18n/ru.json) | <img src="assets/i18n/status/ru.svg" alt="Русский (ru): 749 accepted, 7 review, 27 missing; 96.6%."> 96.6% | [ShulhaOleh](https://github.com/ShulhaOleh) |
-| [Українська (uk)](apps/desktop/src/renderer/src/i18n/uk.json) | <img src="assets/i18n/status/uk.svg" alt="Українська (uk): 748 accepted, 8 review, 27 missing; 96.6%."> 96.6% | [ShevRuslan1](https://github.com/ShevRuslan1), [illianezheviasov](https://github.com/illianezheviasov) |
+| [Українська (uk)](apps/desktop/src/renderer/src/i18n/uk.json) | <img src="assets/i18n/status/uk.svg" alt="Українська (uk): 748 accepted, 8 review, 27 missing; 96.6%."> 96.6% | [ShevRuslan1](https://github.com/ShevRuslan1), [ShulhaOleh](https://github.com/ShulhaOleh), [illianezheviasov](https://github.com/illianezheviasov) |
 | [简体中文 (zh-CN)](apps/desktop/src/renderer/src/i18n/zh-CN.json) | <img src="assets/i18n/status/zh-CN.svg" alt="简体中文 (zh-CN): 749 accepted, 7 review, 27 missing; 96.6%."> 96.6% | [illianezheviasov](https://github.com/illianezheviasov) |
 
 <div class="i18n-status-legend"><img src="assets/i18n/status/legend/accepted.svg" alt=""> Accepted <img src="assets/i18n/status/legend/review.svg" alt=""> Review <img src="assets/i18n/status/legend/missing.svg" alt=""> Missing</div>
